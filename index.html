@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tech Store - HÀ THỊ HIỀN</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========== HEADER + MENU ========== -->
+  <header class="topbar" id="top">
+    <div class="brand">
+      <span class="brand-icon">🛒</span>
+      <div>
+        <div class="brand-name">TECH <span>STORE</span></div>
+        <div class="brand-student">Sinh viên: HÀ THỊ HIỀN</div>
+      </div>
+    </div>
+
+    <nav class="menu">
+    <a href="index.html">Trang chủ</a>
+    <a href="#products">Sản phẩm</a>
+    <a href="#promo">Khuyến mãi</a>
+    <a href="#contact">Liên hệ</a>
+    </nav>
+
+    <div class="cart-pill">🛍️ Giỏ hàng: <b id="cart-count">0</b></div>
+  </header>
+
+  <main>
+    <!-- ========== GIỚI THIỆU ========== -->
+    <section class="hero">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+
+      <div class="hero-text">
+        <span class="tag">✨ CHÀO MỪNG ĐẾN VỚI</span>
+        <h1>TECH <span>STORE</span></h1>
+        <h2>Cửa hàng công nghệ uy tín – Sản phẩm chính hãng – Giá tốt nhất</h2>
+        <p>
+          Tech Store mang đến cho bạn những sản phẩm công nghệ hiện đại, chất lượng cao
+          cùng dịch vụ tận tâm. Chúng tôi luôn đồng hành cùng bạn trong hành trình kết nối
+          và khám phá thế giới số.
+        </p>
+        <div class="hero-buttons">
+          <a href="#products" class="btn btn-primary">Khám phá ngay</a>
+          <a href="#promo" class="btn btn-ghost">Xem khuyến mãi</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="glass-card gc-1">💻<small>Laptop</small></div>
+        <div class="glass-card gc-2">📱<small>Điện thoại</small></div>
+        <div class="glass-card gc-3">🎧<small>Phụ kiện</small></div>
+        <div class="orb"></div>
+      </div>
+    </section>
+
+    <!-- ========== CAM KẾT ========== -->
+    <section class="features">
+      <div class="feature"><span>🛡️</span><b>Sản phẩm chính hãng</b></div>
+      <div class="feature"><span>🚚</span><b>Giao hàng nhanh chóng</b></div>
+      <div class="feature"><span>🎧</span><b>Hỗ trợ 24/7</b></div>
+      <div class="feature"><span>🔧</span><b>Bảo hành uy tín</b></div>
+    </section>
+
+    <!-- ========== DANH SÁCH SẢN PHẨM ========== -->
+    <section class="section" id="products">
+      <h2 class="section-title">Sản phẩm nổi bật</h2>
+
+      <!-- Khung chi tiết: chỉ hiện khi bấm vào hình sản phẩm (dùng :target trong CSS) -->
+      <div class="detail" id="detail-0">
+        <div class="img-box bg-0"><img src="images/laptop2.png" alt="Laptop Dell Inspiron 15"></div>
+        <div>
+          <h2>Tên sản phẩm: Laptop Dell Inspiron 15</h2>
+          <p><b>Giá:</b> <span class="price">15.990.000đ</span></p>
+          <p><b>Mô tả:</b> Laptop phù hợp cho học tập và làm việc.</p>
+          <a href="#thongbao" class="btn btn-primary" onclick="tangGio()">Mua ngay</a>
+          <a href="#products" class="btn btn-back">← Quay lại danh sách</a>
+        </div>
+      </div>
+
+      <div class="detail" id="detail-1">
+        <div class="img-box bg-1"><img src="images/iphone15.png" alt="iPhone 14 128GB"></div>
+        <div>
+          <h2>Tên sản phẩm: iPhone 14 128GB</h2>
+          <p><b>Giá:</b> <span class="price">22.990.000đ</span></p>
+          <p><b>Mô tả:</b> Thiết kế sang trọng, camera sắc nét, hiệu năng vượt trội.</p>
+          <a href="#thongbao" class="btn btn-primary" onclick="tangGio()">Mua ngay</a>
+          <a href="#products" class="btn btn-back">← Quay lại danh sách</a>
+        </div>
+      </div>
+
+      <div class="detail" id="detail-2">
+        <div class="img-box bg-2"><img src="images/image.png" alt="Máy chụp ảnh Fujifilm Instax Mini Evo Nâu"></div>
+        <div>
+          <h2>Tên sản phẩm: Fujifilm Instax Mini Evo Nâu</h2>
+          <p><b>Giá:</b> <span class="price">5.490.000đ</span></p>
+          <p><b>Mô tả:</b> Máy ảnh chụp lấy liền.</p>
+          <a href="#thongbao" class="btn btn-primary" onclick="tangGio()">Mua ngay</a>
+          <a href="#products" class="btn btn-back">← Quay lại danh sách</a>
+        </div>
+      </div>
+     
+<!-- SẢN PHẨM 4: BÀN PHÍM VÀ CHUỘT -->
+<div class="detail" id="detail-3">
+    <div class="img-box bg-3">
+        <img src="images/banphim.png" alt="Bàn phím và chuột không dây">
+    </div>
+    <div>
+        <h2>Tên sản phẩm: Bộ bàn phím và chuột không dây</h2>
+        <p><b>Giá:</b> <span class="price">Liên hệ</span></p>
+        <p><b>Mô tả:</b> Bộ bàn phím và chuột không dây thiết kế nhỏ gọn, màu xanh pastel trẻ trung, phím tròn độc đáo, phù hợp cho học tập và làm việc.</p>
+        <a href="#thongbao" class="btn btn-primary" onclick="tangGio()">Mua ngay</a>
+        <a href="#products" class="btn btn-back">← Quay lại danh sách</a>
+    </div>
+</div>
+
+<!-- SẢN PHẨM 5: ĐỒNG HỒ THÔNG MINH -->
+<div class="detail" id="detail-4">
+    <div class="img-box bg-4">
+        <img src="images/dongho.png" alt="Đồng hồ thông minh">
+    </div>
+    <div>
+        <h2>Tên sản phẩm: Đồng hồ thông minh</h2>
+        <p><b>Giá:</b> <span class="price">Liên hệ</span></p>
+        <p><b>Mô tả:</b> Đồng hồ thông minh thiết kế sang trọng, dây đeo màu hồng nhẹ nhàng, màn hình cảm ứng sắc nét, hỗ trợ theo dõi hoạt động và sức khỏe.</p>
+        <a href="#thongbao" class="btn btn-primary" onclick="tangGio()">Mua ngay</a>
+        <a href="#products" class="btn btn-back">← Quay lại danh sách</a>
+    </div>
+</div>
+
+<!-- SẢN PHẨM 6: MÁY IN CANON -->
+<div class="detail" id="detail-5">
+    <div class="img-box bg-5">
+        <img src="images/mayin.png" alt="Máy in Canon">
+    </div>
+    <div>
+        <h2>Tên sản phẩm: Máy in Canon</h2>
+        <p><b>Giá:</b> <span class="price">Liên hệ</span></p>
+        <p><b>Mô tả:</b> Máy in Canon thiết kế nhỏ gọn, màu đen hiện đại, hỗ trợ in tài liệu nhanh chóng, phù hợp cho văn phòng và gia đình.</p>
+        <a href="#thongbao" class="btn btn-primary" onclick="tangGio()">Mua ngay</a>
+        <a href="#products" class="btn btn-back">← Quay lại danh sách</a>
+    </div>
+</div>
+
+
+      <!-- 3 sản phẩm trên một hàng -->
+      <div class="products">
+        <div class="card">
+          <span class="badge">HOT</span>
+          <a class="img-box bg-0" href="#detail-0" title="Nhấn để xem chi tiết">
+            <img src="images/laptop2.png" alt="Laptop Dell Inspiron 15">
+          </a>
+          <h3>Laptop Dell Inspiron 15</h3>
+          <p>Hiệu năng mạnh mẽ, thiết kế hiện đại, phù hợp cho học tập và làm việc.</p>
+          <div class="price">15.990.000đ</div>
+          <a href="#thongbao" class="btn btn-primary" onclick="tangGio()">Mua ngay</a>
+        </div>
+
+        <div class="card">
+          <span class="badge">MỚI</span>
+          <a class="img-box bg-1" href="#detail-1" title="Nhấn để xem chi tiết">
+            <img src="images/iphone15.png" alt="iPhone 14 128GB">
+          </a>
+          <h3>iPhone 14 128GB</h3>
+          <p>Thiết kế sang trọng, camera sắc nét, hiệu năng vượt trội.</p>
+          <div class="price">22.990.000đ</div>
+          <a href="#thongbao" class="btn btn-primary" onclick="tangGio()">Mua ngay</a>
+        </div>
+
+        <div class="card">
+          <span class="badge">-10%</span>
+          <a class="img-box bg-2" href="#detail-2" title="Nhấn để xem chi tiết">
+            <img src="images/image.png" alt="Máy chụp ảnh Fujifilm Instax Mini Evo Nâu">
+          </a>
+          <h3>Máy chụp ảnh Fujifilm Instax Mini Evo Nâu</h3>
+          <p>Máy ảnh chụp lấy liền.</p>
+          <div class="price">5.490.000đ</div>
+          <a href="#thongbao" class="btn btn-primary" onclick="tangGio()">Mua ngay</a>
+        </div>
+
+<!-- SẢN PHẨM 4 -->
+<div class="card">
+    <span class="badge">MỚI</span>
+    <a class="img-box bg-3" href="#detail-3" title="Nhấn để xem chi tiết">
+        <img src="images/banphim.png" alt="Bàn phím và chuột không dây">
+    </a>
+    <h3>Bàn phím và chuột không dây</h3>
+    <p>Thiết kế màu xanh pastel trẻ trung, kết nối không dây tiện lợi.</p>
+    <a href="#thongbao" class="btn btn-primary" onclick="tangGio()">Mua ngay</a>
+</div>
+
+<!-- SẢN PHẨM 5 -->
+<div class="card">
+    <span class="badge">HOT</span>
+    <a class="img-box bg-4" href="#detail-4" title="Nhấn để xem chi tiết">
+        <img src="images/dongho.png" alt="Đồng hồ thông minh">
+    </a>
+    <h3>Đồng hồ thông minh</h3>
+    <p>Thiết kế thanh lịch, màn hình cảm ứng, hỗ trợ theo dõi sức khỏe.</p>
+    <a href="#thongbao" class="btn btn-primary" onclick="tangGio()">Mua ngay</a>
+</div>
+
+<!-- SẢN PHẨM 6 -->
+<div class="card">
+    <span class="badge">MỚI</span>
+    <a class="img-box bg-5" href="#detail-5" title="Nhấn để xem chi tiết">
+        <img src="images/mayin.png" alt="Máy in Canon">
+    </a>
+    <h3>Máy in Canon</h3>
+    <p>Thiết kế nhỏ gọn, in tài liệu nhanh chóng, phù hợp văn phòng.</p>
+    <a href="#thongbao" class="btn btn-primary" onclick="tangGio()">Mua ngay</a>
+</div>
+
+      </div>
+    </section>
+
+    <!-- ========== KHUYẾN MÃI ========== -->
+    <section class="promo" id="promo">
+      <div>
+        <span class="tag tag-dark">🔥 ƯU ĐÃI THÁNG NÀY</span>
+        <h2>Giảm đến 20% cho học sinh – sinh viên</h2>
+        <p>Áp dụng cho tất cả laptop và điện thoại. Mang theo thẻ sinh viên khi mua hàng.</p>
+      </div>
+      <div class="promo-badge">-20%</div>
+    </section>
+
+    <!-- ========== LIÊN HỆ ========== -->
+    <section class="section" id="contact">
+      <h2 class="section-title">Liên hệ với chúng tôi</h2>
+      <div class="contact-wrap">
+        <div class="contact-info">
+          <h3>Tech Store luôn sẵn sàng hỗ trợ bạn</h3>
+          <p>📍 123 Đường ABC, TP. Hồ Chí Minh</p>
+          <p>☎ 0123 456 789</p>
+          <p>✉ techstore@email.com</p>
+          <p>🕘 8:00 – 21:00 mỗi ngày</p>
+        </div>
+
+        <!-- required: trình duyệt tự báo lỗi nếu bỏ trống, không cần JavaScript -->
+        <form id="contact-form" action="#products" method="get">
+          <label for="name">Họ và tên</label>
+          <input type="text" id="name" name="name" placeholder="Nhập họ và tên" required>
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="example@gmail.com" required>
+
+          <label for="phone">Số điện thoại</label>
+          <input type="tel" id="phone" name="phone" placeholder="0123 456 789">
+
+          <label for="content">Nội dung yêu cầu</label>
+          <textarea id="content" name="content" rows="4" placeholder="Bạn cần tư vấn gì?"></textarea>
+
+          <button type="submit" class="btn btn-primary">Gửi</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="brand-name">TECH <span>STORE</span></div>
+    <p>© 2026 Tech Store · Sinh viên thực hiện: Hà THị Hiền</p>
+  </footer>
+
+  <!-- Thông báo khi bấm "Mua ngay" (hiện bằng :target trong CSS) -->
+  <div class="modal" id="thongbao">
+    <div class="modal-box">
+      <h3>Bạn đã chọn sản phẩm!</h3>
+      <a href="#products" class="btn btn-primary">Đóng</a>
+    </div>
+  </div>
+<script>
+  var gio = 0;                      // biến đếm số lần bấm Mua ngay
+  function tangGio() {
+    gio = gio + 1;                  // tăng thêm 1
+    document.getElementById("cart-count").innerHTML = gio;  // hiện số lên trang
+  }
+</script>
+</body>
+</html>
